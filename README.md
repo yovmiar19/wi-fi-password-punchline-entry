@@ -20,3 +20,16 @@ One-line comedy entry for the [Wi-Fi Password Punchline Sprint](https://make.fun
 ```bash
 python3 main.py
 ```
+
+## Verification
+
+The entry is exactly 43 characters / 43 bytes, UTF-8, with no trailing
+newline. `main.py` verifies this itself after writing: it reads
+`/output/entry.txt` back and asserts the bytes match the entry line
+exactly (and that the length is 43). You can check it independently:
+
+```bash
+python3 main.py
+wc -c /output/entry.txt   # 43
+cat /output/entry.txt      # My will just says 'check under the router.'
+```
